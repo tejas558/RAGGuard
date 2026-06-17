@@ -6,6 +6,8 @@ This repository is a complete, runnable prototype for the paper idea:
 
 It builds a small synthetic company-document RAG benchmark, compares baseline RAG against a privacy firewall, and generates the figures needed for a first paper draft.
 
+![RAGGuard headline figure](headline.png)
+
 ## What this repo produces
 
 After running the experiment, you get:
